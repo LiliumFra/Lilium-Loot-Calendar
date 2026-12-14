@@ -1,4 +1,4 @@
-# Lilium Loot Calendar
+# Lilium Game Claimer
 
 Calendario de juegos gratis de Lilium Labs. Consulta promociones públicas de Epic para una región y guarda el cierre como recordatorio .ics. Las otras tiendas accesibles desde el panel son atajos, no catálogos integrados.
 

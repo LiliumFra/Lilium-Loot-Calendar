@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Lilium Loot Calendar",
+  "name": "Lilium Game Claimer",
   "version": "0.1.0",
   "description": "Consulta juegos gratis y exporta sus fechas de cierre a tu calendario. No accede a tus cuentas.",
   "icons": {

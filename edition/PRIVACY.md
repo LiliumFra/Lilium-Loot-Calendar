@@ -1,4 +1,4 @@
-# Privacidad de Lilium Loot Calendar
+# Privacidad de Lilium Game Claimer
 
 La extensión no solicita cuenta, no accede a sesiones de tiendas y no incluye publicidad, analítica ni rastreadores. No guarda ni transmite historiales de uso.
 

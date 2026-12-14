@@ -13,5 +13,5 @@ for target in chromium firefox; do
   if [[ "$target" == firefox ]]; then cp "$source_dir/manifest.firefox.json" "$work/$target/manifest.json"; fi
   # Build from this explicit allowlist with stable order and no paths outside the archive root.
   (cd "$work/$target"; find . -type f -print | LC_ALL=C sort | zip -q -X "$work/$target.zip" -@)
-  mv "$work/$target.zip" "$out/Lilium-Loot-Calendar-0.1.0-$target.zip"
+  mv "$work/$target.zip" "$out/Lilium-Game-Claimer-0.1.0-$target.zip"
 done
