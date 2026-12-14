@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lilium Loot Calendar</title><link rel="stylesheet" href="popup.css"></head>
+<body><header><div class="mark" aria-hidden="true">L</div><div><h1>Lilium Loot Calendar</h1><p>Juegos gratis, antes de que se acaben.</p></div></header>
+<main><form id="lookup"><label for="country">Región</label><select id="country" name="country"><option value="AR">Argentina</option><option value="EC">Ecuador</option><option value="ES">España</option><option value="US">Estados Unidos</option><option value="MX">México</option></select><button type="submit">Consultar Epic</button></form>
+<p id="status" role="status" aria-live="polite">Consulta ofertas públicas, sin iniciar sesión.</p>
+<ul id="offers"></ul>
+<nav aria-label="Tiendas oficiales"><a href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener noreferrer">Epic</a><a href="https://store.steampowered.com/search/?maxprice=free" target="_blank" rel="noopener noreferrer">Steam</a><a href="https://www.gog.com/en/games?priceRange=0,0" target="_blank" rel="noopener noreferrer">GOG</a></nav>
+</main><footer>No canjea juegos ni accede a cuentas. Las tiendas confirman disponibilidad.</footer>
+<script src="popup.mjs" type="module"></script></body></html>

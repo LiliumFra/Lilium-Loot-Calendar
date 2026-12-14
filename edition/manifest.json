@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Lilium Loot Calendar",
+  "version": "0.1.0",
+  "description": "Consulta juegos gratis y exporta sus fechas de cierre a tu calendario. No accede a tus cuentas.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "96": "icons/96.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "96": "icons/96.png",
+      "128": "icons/128.png"
+    }
+  },
+  "optional_host_permissions": [
+    "https://store-site-backend-static-ipv4.ak.epicgames.com/*"
+  ]
+}
